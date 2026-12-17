@@ -289,4 +289,4 @@ if st.button("Envoyer") and question:
     
 
 st.markdown("---")
-st.caption("🌍 WATER CONFLICT — Anas OUDADDA / Master Hydroprotech")
+st.caption("🌍 WATER CONFLICT —/ Master Hydroprotech")
